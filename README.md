@@ -111,7 +111,7 @@ Full builds ship pinned **stable** releases. Pins (version, download URL, SHA-25
 
 | Tool | Version | Windows x64 | Linux x64 | macOS arm64 / x86_64 |
 |------|---------|-------------|-----------|----------------------|
-| FFmpeg | 9.0.2 (stable) | [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) essentials build, committed via Git LFS | [Martin Riedl](https://ffmpeg.martin-riedl.de/) static build (glibc ≥ 2.35) | [Martin Riedl](https://ffmpeg.martin-riedl.de/) static builds |
+| FFmpeg | 9.1 (stable) | [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) essentials build, committed via Git LFS | [Martin Riedl](https://ffmpeg.martin-riedl.de/) static build (glibc ≥ 2.35) | [Martin Riedl](https://ffmpeg.martin-riedl.de/) static builds |
 | ExifTool | 13.55 (production) | Official Windows package (`exiftool.exe` + `exiftool_files`), Git LFS | Official `Image-ExifTool` Perl distribution (`exiftool` + `lib/`) | Same as Linux |
 
 ExifTool marks some versions as **production releases** ([history](https://exiftool.org/history.html)). Later numbered versions are development releases, so Full builds follow the production line.

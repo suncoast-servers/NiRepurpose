@@ -21,7 +21,7 @@ NiRepurpose uses ExifTool and FFmpeg.
    Windows Full builds bundle the official Windows package, which includes
    Strawberry Perl (see tools/exiftool_files/Licenses_Strawberry_Perl.zip).
 
-2) FFmpeg 9.0.2 (stable release)
+2) FFmpeg 9.1 (stable release)
    FFmpeg is licensed under the LGPL/GPL depending on build configuration.
    The bundled builds below are GPL builds.
    Project: FFmpeg
