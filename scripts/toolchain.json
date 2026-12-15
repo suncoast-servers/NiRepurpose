@@ -1,14 +1,14 @@
 {
   "_comment": "Pinned ffmpeg + ExifTool for Full builds. Edit via PR only; scripts/fetch_tools.py downloads, verifies sha256 and extracts into tools/.",
   "ffmpeg": {
-    "version": "9.0.2",
+    "version": "9.1",
     "channel": "stable",
-    "version_regex": "ffmpeg version n?9\\.0\\.2(?![0-9])",
+    "version_regex": "ffmpeg version n?9\\.1(?![0-9])",
     "platforms": {
       "windows-x64": {
         "source": "gyan.dev release build (GitHub mirror GyanD/codexffmpeg), essentials variant",
-        "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-essentials_build.zip",
-        "sha256": "60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba",
+        "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+        "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
         "extract": [
           {
             "from": "*/bin/ffmpeg.exe",
@@ -18,8 +18,8 @@
       },
       "linux-x64": {
         "source": "Martin Riedl static release build (needs glibc >= 2.35)",
-        "url": "https://ffmpeg.martin-riedl.de/download/linux/amd64/1789931100_9.0.2/ffmpeg.zip",
-        "sha256": "fa8ecf4abbd290d98f7d188b8649cc6b391ae209a98452be955a15aab1909d7f",
+        "url": "https://ffmpeg.martin-riedl.de/download/linux/amd64/1795205506_9.1/ffmpeg.zip",
+        "sha256": "707d4fa675932cc310e39e1506ac9224049786119689e345fed1c453a8a0896e",
         "extract": [
           {
             "from": "ffmpeg",
@@ -29,8 +29,8 @@
       },
       "macos-arm64": {
         "source": "Martin Riedl static release build",
-        "url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1789931890_9.0.2/ffmpeg.zip",
-        "sha256": "c8ed4c4e6978a03c485edbfe4e0a5dc2380f8a30bba5150531b31b094492d924",
+        "url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffmpeg.zip",
+        "sha256": "1f66e9a690a7f1c9e60b012379f8869c11818d1797f45b21dbb2f2564ba61ae1",
         "extract": [
           {
             "from": "ffmpeg",
@@ -40,8 +40,8 @@
       },
       "macos-x64": {
         "source": "Martin Riedl static release build",
-        "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1789931006_9.0.2/ffmpeg.zip",
-        "sha256": "7c6b4125b191cbf773832dc51f424cf2b6bb7da43007d1e066f95909e47cacd4",
+        "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffmpeg.zip",
+        "sha256": "35b3d82cccc2c1d644d49d15f5e57eb913a08ef68f798042c90eecec62c51f1e",
         "extract": [
           {
             "from": "ffmpeg",
@@ -52,14 +52,14 @@
     }
   },
   "exiftool": {
-    "version": "13.55",
+    "version": "13.68",
     "channel": "production",
-    "version_regex": "^13\\.55$",
+    "version_regex": "^13\\.68$",
     "platforms": {
       "windows-x64": {
         "source": "Official Windows 64-bit package (exiftool.org via SourceForge)",
-        "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.55_64.zip/download",
-        "sha256": "9fadaf5221dcb07a5d018e21c8529e257917d2fad1fdfc8e64855c4fb73293df",
+        "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.68_64.zip/download",
+        "sha256": "5a8826d52ecbf52147ad97326b00b35e00168b83fa068931f11be3984295b7bf",
         "extract": [
           {
             "from": "*/exiftool(-k).exe",
@@ -73,8 +73,8 @@
       },
       "unix": {
         "source": "Official Perl distribution Image-ExifTool (exiftool.org via SourceForge)",
-        "url": "https://sourceforge.net/projects/exiftool/files/Image-ExifTool-13.55.tar.gz/download",
-        "sha256": "5f4c81d34ad406538c2871ad72dbfceb5d9b412b2f16cbbeb4d712d270846667",
+        "url": "https://sourceforge.net/projects/exiftool/files/Image-ExifTool-13.68.tar.gz/download",
+        "sha256": "5924f8d1c12f1ac2327eaa0fc59516506d3ae14fdaf5e691b025a0946c2453ef",
         "extract": [
           {
             "from": "*/exiftool",

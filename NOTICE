@@ -14,14 +14,14 @@ NiRepurpose uses ExifTool and FFmpeg.
 - **Lite releases** expect these tools installed on the user's PATH.
 - **Full releases** bundle these tools for easier distribution.
 
-1) ExifTool 13.55 (production release)
+1) ExifTool 13.68 (production release)
    ExifTool by Phil Harvey (Perl / distribution license).
    Project: ExifTool
    Source: https://exiftool.org/
    Windows Full builds bundle the official Windows package, which includes
    Strawberry Perl (see tools/exiftool_files/Licenses_Strawberry_Perl.zip).
 
-2) FFmpeg 9.0.2 (stable release)
+2) FFmpeg 9.1 (stable release)
    FFmpeg is licensed under the LGPL/GPL depending on build configuration.
    The bundled builds below are GPL builds.
    Project: FFmpeg
